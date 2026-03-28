@@ -1,0 +1,79 @@
+:root {
+  --palmpay-dark-purple: #3a006f;
+  /* Approximate deep purple from the design */
+  --palmpay-light-purple: #8120e5;
+  /* The purple of the model's shirt */
+  --palmpay-shadow: rgba(58, 0, 111, 0.1);
+  --palmpay-yellow-border: #f9d949;
+  /* Yellow line at the bottom of the card */
+}
+
+.feature-section-bg {
+  background: linear-gradient(135deg, #fff 0%, #fdf9ff 100%);
+  overflow: hidden;
+  /* Prevent horizontal scroll from the large card */
+}
+
+/* Custom dark text color for main heading */
+.palmpay-heading {
+  color: var(--palmpay-dark-purple);
+  font-weight: 700;
+  font-size: 50px
+}
+
+/* Custom lighter purple for subheading */
+.palmpay-subheading {
+  color: var(--palmpay-light-purple);
+  font-weight: 400;
+  font-size: 25px;
+}
+
+/* Specific styling for the purple info cards */
+.info-card-custom {
+  background-color: var(--palmpay-dark-purple);
+  border: none;
+  border-radius: 20px;
+  color: white;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 10px 20px var(--palmpay-shadow);
+  transition: transform 0.2s ease-in-out;
+  cursor: default;
+}
+
+.info-card-custom:hover {
+  transform: translateY(-3px);
+}
+
+/* Creating the yellow border line at the bottom of the card */
+.info-card-custom::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 15px;
+  /* Slight inset like in the image */
+  right: 15px;
+  height: 4px;
+  background-color: var(--palmpay-yellow-border);
+  border-radius: 0 0 4px 4px;
+}
+
+/* Text styles inside the card */
+.info-card-custom h5 {
+  font-weight: 600;
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+}
+
+.info-card-custom p {
+  opacity: 0.9;
+  font-weight: 300;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+/* Image scaling to match the large oversized card look */
+.hero-image-container img {
+  transform: scale(1.1);
+  /* To make it overlap slightly more like the design */
+  transform-origin: center right;
+}
